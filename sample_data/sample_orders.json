@@ -1,0 +1,2370 @@
+[{
+        "order_id": "DP-DEV-000001",
+        "order_ts": "2026-10-27T11:38:45Z",
+        "updated_at": "2026-10-27T11:38:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C001",
+            "name": "Aarav Shah",
+            "email": "aarav.shah@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P007",
+                "name": "Monitor",
+                "category": "Electronics",
+                "list_price": 13500.0,
+                "quantity": 4,
+                "unit_price": 13500.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000002",
+        "order_ts": "2026-10-27T16:26:45Z",
+        "updated_at": "2026-10-27T16:26:45Z",
+        "status": "PLACED",
+        "channel": "MOBILE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C009",
+            "name": "Arjun Menon",
+            "email": "arjun.menon@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "John Mathew"
+        },
+        "items": [{
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 2,
+                "unit_price": -1,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000003",
+        "order_ts": "2026-10-27T21:14:45Z",
+        "updated_at": "2026-10-27T21:14:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C012",
+            "name": "Tara Bose",
+            "email": "tara.bose@example.com",
+            "city": "Mumbai",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "John Mathew"
+        },
+        "items": [{
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2500.0,
+                "quantity": 2,
+                "unit_price": 2500.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000001",
+        "order_ts": "2026-10-27T11:38:45Z",
+        "updated_at": "2026-10-27T21:14:45Z",
+        "status": "CANCELLED",
+        "channel": "ONLINE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C001",
+            "name": "Aarav Shah",
+            "email": "aarav.shah@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P007",
+                "name": "Monitor",
+                "category": "Electronics",
+                "list_price": 13500.0,
+                "quantity": 4,
+                "unit_price": 13500.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000004",
+        "order_ts": "2026-10-28T02:02:45Z",
+        "updated_at": "2026-10-28T02:02:45Z",
+        "status": "PLACED",
+        "channel": "MOBILE",
+        "payment_method": "NETBANKING",
+        "customer": {
+            "customer_id": "C002",
+            "name": "Diya Nair",
+            "email": "diya.nair@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 2,
+                "unit_price": 450.0,
+                "discount_pct": 5
+            }, {
+                "product_id": "P007",
+                "name": "Monitor",
+                "category": "Electronics",
+                "list_price": 13500.0,
+                "quantity": 4,
+                "unit_price": 13500.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 1,
+                "unit_price": 11500.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000005",
+        "order_ts": "2026-10-28T06:50:45Z",
+        "updated_at": "2026-10-28T06:50:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C004",
+            "name": "Meera Iyer",
+            "email": "meera.iyer@example.com",
+            "city": "Mumbai",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S02",
+            "name": "DataPulse Saket",
+            "city": "Delhi",
+            "region": "North",
+            "manager": "Amit Verma"
+        },
+        "items": [{
+                "product_id": "P007",
+                "name": "Monitor",
+                "category": "Electronics",
+                "list_price": 13500.0,
+                "quantity": 3,
+                "unit_price": 13500.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 3,
+                "unit_price": 1200.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P003",
+                "name": "Office Chair",
+                "category": "Furniture",
+                "list_price": 7200.0,
+                "quantity": 3,
+                "unit_price": 7200.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000006",
+        "order_ts": "2026-10-28T11:38:45Z",
+        "updated_at": "2026-10-28T11:38:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C005",
+            "name": "Rohan Das",
+            "email": "rohan.das@example.com",
+            "city": "Kolkata",
+            "region": "East",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2500.0,
+                "quantity": 2,
+                "unit_price": 2500.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000007",
+        "order_ts": "2026-10-28T16:26:45Z",
+        "updated_at": "2026-10-28T16:26:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C007",
+            "name": "Vivaan Joshi",
+            "email": "vivaan.joshi@example.com",
+            "city": "Bengaluru",
+            "region": "South",
+            "loyalty_tier": null
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 1,
+                "unit_price": 11500.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2500.0,
+                "quantity": 3,
+                "unit_price": 2500.0,
+                "discount_pct": 5
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000008",
+        "order_ts": "2026-10-28T21:14:45Z",
+        "updated_at": "2026-10-28T21:14:45Z",
+        "status": "PLACED",
+        "channel": "MOBILE",
+        "payment_method": "NETBANKING",
+        "customer": {
+            "customer_id": "C011",
+            "name": "Neel Kapoor",
+            "email": "neel.kapoor@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S03",
+            "name": "DataPulse Indiranagar",
+            "city": "Bengaluru",
+            "region": "South",
+            "manager": "Farah Ali"
+        },
+        "items": [{
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 3,
+                "unit_price": 1200.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2500.0,
+                "quantity": 2,
+                "unit_price": 2500.0,
+                "discount_pct": 5
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000009",
+        "order_ts": "2026-10-29T02:02:45Z",
+        "updated_at": "2026-10-29T02:02:45Z",
+        "status": "PLACED",
+        "channel": "MOBILE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C010",
+            "name": "Isha Patil",
+            "email": "isha.patil@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P005",
+                "name": "Backpack",
+                "category": "Accessories",
+                "list_price": 1800.0,
+                "quantity": 1,
+                "unit_price": 1800.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000005",
+        "order_ts": "2026-10-28T06:50:45Z",
+        "updated_at": "2026-10-29T02:02:45Z",
+        "status": "CANCELLED",
+        "channel": "ONLINE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C004",
+            "name": "Meera Iyer",
+            "email": "meera.iyer@example.com",
+            "city": "Mumbai",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S02",
+            "name": "DataPulse Saket",
+            "city": "Delhi",
+            "region": "North",
+            "manager": "Amit Verma"
+        },
+        "items": [{
+                "product_id": "P007",
+                "name": "Monitor",
+                "category": "Electronics",
+                "list_price": 13500.0,
+                "quantity": 3,
+                "unit_price": 13500.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 3,
+                "unit_price": 1200.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P003",
+                "name": "Office Chair",
+                "category": "Furniture",
+                "list_price": 7200.0,
+                "quantity": 3,
+                "unit_price": 7200.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000010",
+        "order_ts": "2026-10-29T06:50:45Z",
+        "updated_at": "2026-10-29T06:50:45Z",
+        "status": "PLACED",
+        "channel": "STORE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C010",
+            "name": "Isha Patil",
+            "email": "isha.patil@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 2,
+                "unit_price": 450.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 2,
+                "unit_price": 58000.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 4,
+                "unit_price": 1200.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000011",
+        "order_ts": "2026-10-29T11:38:45Z",
+        "updated_at": "2026-10-29T11:38:45Z",
+        "status": "PLACED",
+        "channel": "MOBILE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C009",
+            "name": "Arjun Menon",
+            "email": "arjun.menon@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P007",
+                "name": "Monitor",
+                "category": "Electronics",
+                "list_price": 13500.0,
+                "quantity": 1,
+                "unit_price": 13500.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 4,
+                "unit_price": 450.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000012",
+        "order_ts": "2026-10-29T16:26:45Z",
+        "updated_at": "2026-10-29T16:26:45Z",
+        "status": "PLACED",
+        "channel": "MOBILE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C007",
+            "name": "Vivaan Joshi",
+            "email": "vivaan.joshi@example.com",
+            "city": "Bengaluru",
+            "region": "South",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S03",
+            "name": "DataPulse Indiranagar",
+            "city": "Bengaluru",
+            "region": "South",
+            "manager": "Farah Ali"
+        },
+        "items": [{
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 3,
+                "unit_price": 11500.0,
+                "discount_pct": 10
+            }, {
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2500.0,
+                "quantity": 3,
+                "unit_price": 2500.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000013",
+        "order_ts": "2026-10-29T21:14:45Z",
+        "updated_at": "2026-10-29T21:14:45Z",
+        "status": "PLACED",
+        "channel": "STORE",
+        "payment_method": "NETBANKING",
+        "customer": {
+            "customer_id": "C005",
+            "name": "Rohan Das",
+            "email": "rohan.das@example.com",
+            "city": "Kolkata",
+            "region": "East",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 2,
+                "unit_price": 1200.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P007",
+                "name": "Monitor",
+                "category": "Electronics",
+                "list_price": 13500.0,
+                "quantity": 2,
+                "unit_price": 13500.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": null,
+        "order_ts": "2026-10-30T02:02:45Z",
+        "updated_at": "2026-10-30T02:02:45Z",
+        "status": "PLACED",
+        "channel": "STORE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C003",
+            "name": "Kabir Rao",
+            "email": "kabir.rao@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S03",
+            "name": "DataPulse Indiranagar",
+            "city": "Bengaluru",
+            "region": "South",
+            "manager": "Farah Ali"
+        },
+        "items": [{
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 1,
+                "unit_price": 11500.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P005",
+                "name": "Backpack",
+                "category": "Accessories",
+                "list_price": 1800.0,
+                "quantity": 2,
+                "unit_price": 1800.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000015",
+        "order_ts": "2026-10-30T06:50:45Z",
+        "updated_at": "2026-10-30T06:50:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "NETBANKING",
+        "customer": {
+            "customer_id": "C001",
+            "name": "Aarav Shah",
+            "email": "aarav.shah@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P003",
+                "name": "Office Chair",
+                "category": "Furniture",
+                "list_price": 7200.0,
+                "quantity": 4,
+                "unit_price": 7200.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000016",
+        "order_ts": "2026-10-30T11:38:45Z",
+        "updated_at": "2026-10-30T11:38:45Z",
+        "status": "PLACED",
+        "channel": "MOBILE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C006",
+            "name": "Sara Khan",
+            "email": "sara.khan@example.com",
+            "city": "Chennai",
+            "region": "South",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2500.0,
+                "quantity": 1,
+                "unit_price": 2500.0,
+                "discount_pct": 10
+            }, {
+                "product_id": "P003",
+                "name": "Office Chair",
+                "category": "Furniture",
+                "list_price": 7200.0,
+                "quantity": 1,
+                "unit_price": 7200.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 2,
+                "unit_price": 11500.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000010",
+        "order_ts": "29-10-2026 06:50:45",
+        "updated_at": "2026-10-30T11:38:45Z",
+        "status": "PAID",
+        "channel": "STORE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C010",
+            "name": "Isha Patil",
+            "email": "isha.patil@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 2,
+                "unit_price": 450.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 2,
+                "unit_price": 58000.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 4,
+                "unit_price": 1200.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000017",
+        "order_ts": "2026-10-30T16:26:45Z",
+        "updated_at": "2026-10-30T16:26:45Z",
+        "status": "???",
+        "channel": "MOBILE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C005",
+            "name": "Rohan Das",
+            "email": "rohan.das@example.com",
+            "city": "Kolkata",
+            "region": "East",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P003",
+                "name": "Office Chair",
+                "category": "Furniture",
+                "list_price": 7200.0,
+                "quantity": 3,
+                "unit_price": 7200.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000002",
+        "order_ts": "2026-10-27T16:26:45Z",
+        "updated_at": "2026-10-30T16:26:45Z",
+        "status": "PAID",
+        "channel": "MOBILE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C009",
+            "name": "Arjun Menon",
+            "email": "arjun.menon@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 2,
+                "unit_price": 58000.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000018",
+        "order_ts": "2026-10-30T21:14:45Z",
+        "updated_at": "2026-10-30T21:14:45Z",
+        "status": "PLACED",
+        "channel": "MOBILE",
+        "payment_method": "NETBANKING",
+        "customer": {
+            "customer_id": "C006",
+            "name": "Sara Khan",
+            "email": "sara.khan@example.com",
+            "city": "Chennai",
+            "region": "South",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P005",
+                "name": "Backpack",
+                "category": "Accessories",
+                "list_price": 1800.0,
+                "quantity": 4,
+                "unit_price": 1800.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P007",
+                "name": "Monitor",
+                "category": "Electronics",
+                "list_price": 13500.0,
+                "quantity": 3,
+                "unit_price": 13500.0,
+                "discount_pct": 5
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000019",
+        "order_ts": "2026-10-31T02:02:45Z",
+        "updated_at": "2026-10-31T02:02:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C008",
+            "name": "Anaya Gupta",
+            "email": "anaya.gupta@example.com",
+            "city": "Kolkata",
+            "region": "East",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 3,
+                "unit_price": 58000.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P005",
+                "name": "Backpack",
+                "category": "Accessories",
+                "list_price": 1800.0,
+                "quantity": 1,
+                "unit_price": 1800.0,
+                "discount_pct": 10
+            }, {
+                "product_id": "P003",
+                "name": "Office Chair",
+                "category": "Furniture",
+                "list_price": 7200.0,
+                "quantity": 4,
+                "unit_price": 7200.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000020",
+        "order_ts": "2026-10-31T06:50:45Z",
+        "updated_at": "2026-10-31T06:50:45Z",
+        "status": "PLACED",
+        "channel": "MOBILE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C004",
+            "name": "Meera Iyer",
+            "email": "meera.iyer@example.com",
+            "city": "Mumbai",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 1,
+                "unit_price": 58000.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000021",
+        "order_ts": "2026-10-31T11:38:45Z",
+        "updated_at": "2026-10-31T11:38:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C007",
+            "name": "Vivaan Joshi",
+            "email": "vivaan.joshi@example.com",
+            "city": "Bengaluru",
+            "region": "South",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 2,
+                "unit_price": 1200.0,
+                "discount_pct": 5
+            }, {
+                "product_id": "P005",
+                "name": "Backpack",
+                "category": "Accessories",
+                "list_price": 1800.0,
+                "quantity": 2,
+                "unit_price": 1800.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000022",
+        "order_ts": "2026-10-31T16:26:45Z",
+        "updated_at": "2026-10-31T16:26:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C003",
+            "name": "Kabir Rao",
+            "email": "kabir.rao@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P005",
+                "name": "Backpack",
+                "category": "Accessories",
+                "list_price": 1800.0,
+                "quantity": 1,
+                "unit_price": 1800.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 3,
+                "unit_price": 450.0,
+                "discount_pct": 10
+            }, {
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 4,
+                "unit_price": 1200.0,
+                "discount_pct": 5
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000023",
+        "order_ts": "2026-10-31T21:14:45Z",
+        "updated_at": "2026-10-31T21:14:45Z",
+        "status": "PLACED",
+        "channel": "STORE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C008",
+            "name": "Anaya Gupta",
+            "email": "anaya.gupta@example.com",
+            "city": "Kolkata",
+            "region": "East",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S02",
+            "name": "DataPulse Saket",
+            "city": "Delhi",
+            "region": "North",
+            "manager": "Amit Verma"
+        },
+        "items": [{
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 4,
+                "unit_price": 1200.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000022",
+        "order_ts": "2026-10-31T16:26:45Z",
+        "updated_at": "2026-10-31T21:14:45Z",
+        "status": "PAID",
+        "channel": "ONLINE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C003",
+            "name": "Kabir Rao",
+            "email": "kabir.rao@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P005",
+                "name": "Backpack",
+                "category": "Accessories",
+                "list_price": 1800.0,
+                "quantity": 1,
+                "unit_price": 1800.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 3,
+                "unit_price": 450.0,
+                "discount_pct": 10
+            }, {
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 4,
+                "unit_price": 1200.0,
+                "discount_pct": 5
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000024",
+        "order_ts": "2026-11-01T02:02:45Z",
+        "updated_at": "2026-11-01T02:02:45Z",
+        "status": "placed",
+        "channel": "STORE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C003",
+            "name": "KABIR RAO",
+            "email": "kabir.rao@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S02",
+            "name": "DataPulse Saket",
+            "city": "Delhi",
+            "region": "North",
+            "manager": "Amit Verma"
+        },
+        "items": [{
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 3,
+                "unit_price": 58000.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 3,
+                "unit_price": 11500.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000010",
+        "order_ts": "2026-10-29T06:50:45Z",
+        "updated_at": "2026-11-01T02:02:45Z",
+        "status": "CANCELLED",
+        "channel": "STORE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C010",
+            "name": "Isha Patil",
+            "email": "isha.patil@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 2,
+                "unit_price": 450.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 2,
+                "unit_price": 58000.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 4,
+                "unit_price": 1200.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000025",
+        "order_ts": "2026-11-01T06:50:45Z",
+        "updated_at": "2026-11-01T06:50:45Z",
+        "status": "PLACED",
+        "channel": "MOBILE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C001",
+            "name": "Aarav Shah",
+            "email": "aarav.shah@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S03",
+            "name": "DataPulse Indiranagar",
+            "city": "Bengaluru",
+            "region": "South",
+            "manager": "Farah Ali"
+        },
+        "items": [{
+                "product_id": "P003",
+                "name": "Office Chair",
+                "category": "Furniture",
+                "list_price": 7200.0,
+                "quantity": 4,
+                "unit_price": 7200.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 4,
+                "unit_price": 1200.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000026",
+        "order_ts": "2026-11-01T11:38:45Z",
+        "updated_at": "2026-11-01T11:38:45Z",
+        "status": "placed",
+        "channel": "STORE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C012",
+            "name": "TARA BOSE",
+            "email": "tara.bose@example.com",
+            "city": "Mumbai",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 4,
+                "unit_price": 58000.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P003",
+                "name": "Office Chair",
+                "category": "Furniture",
+                "list_price": 7200.0,
+                "quantity": 1,
+                "unit_price": 7200.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2625.0,
+                "quantity": 4,
+                "unit_price": 2625.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000027",
+        "order_ts": "2026-11-01T16:26:45Z",
+        "updated_at": "2026-11-01T16:26:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "NETBANKING",
+        "customer": {
+            "customer_id": "C003",
+            "name": "Kabir Rao",
+            "email": "kabir.rao@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S03",
+            "name": "DataPulse Indiranagar",
+            "city": "Bengaluru",
+            "region": "South",
+            "manager": "Farah Ali"
+        },
+        "items": [{
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 3,
+                "unit_price": 11500.0,
+                "discount_pct": 10
+            }, {
+                "product_id": "P003",
+                "name": "Office Chair",
+                "category": "Furniture",
+                "list_price": 7200.0,
+                "quantity": 3,
+                "unit_price": 7200.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000004",
+        "order_ts": "2026-10-28T02:02:45Z",
+        "updated_at": "2026-11-01T16:26:45Z",
+        "status": "CANCELLED",
+        "channel": "MOBILE",
+        "payment_method": "NETBANKING",
+        "customer": {
+            "customer_id": "C002",
+            "name": "Diya Nair",
+            "email": "diya.nair@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 2,
+                "unit_price": 450.0,
+                "discount_pct": 5
+            }, {
+                "product_id": "P007",
+                "name": "Monitor",
+                "category": "Electronics",
+                "list_price": 13500.0,
+                "quantity": 4,
+                "unit_price": 13500.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 1,
+                "unit_price": 11500.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000028",
+        "order_ts": "2026-11-01T21:14:45Z",
+        "updated_at": "2026-11-01T21:14:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C003",
+            "name": "Kabir Rao",
+            "email": "kabir.rao@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S02",
+            "name": "DataPulse Saket",
+            "city": "Delhi",
+            "region": "North",
+            "manager": "Amit Verma"
+        },
+        "items": [{
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 3,
+                "unit_price": 11500.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P007",
+                "name": "Monitor",
+                "category": "Electronics",
+                "list_price": 13500.0,
+                "quantity": 1,
+                "unit_price": 13500.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000029",
+        "order_ts": "2026-11-02T02:02:45Z",
+        "updated_at": "2026-11-02T02:02:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C010",
+            "name": "Isha Patil",
+            "email": "isha.patil@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 4,
+                "unit_price": 58000.0,
+                "discount_pct": 5
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000016",
+        "order_ts": "30-10-2026 11:38:45",
+        "updated_at": "2026-11-02T02:02:45Z",
+        "status": "CANCELLED",
+        "channel": "MOBILE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C006",
+            "name": "Sara Khan",
+            "email": "sara.khan@example.com",
+            "city": "Chennai",
+            "region": "South",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2625.0,
+                "quantity": 1,
+                "unit_price": 2500.0,
+                "discount_pct": 10
+            }, {
+                "product_id": "P003",
+                "name": "Office Chair",
+                "category": "Furniture",
+                "list_price": 7200.0,
+                "quantity": 1,
+                "unit_price": 7200.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 2,
+                "unit_price": 11500.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000030",
+        "order_ts": "2026-11-02T06:50:45Z",
+        "updated_at": "2026-11-02T06:50:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C007",
+            "name": "Vivaan Joshi",
+            "email": "vivaan.joshi@example.com",
+            "city": "Bengaluru",
+            "region": "South",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 1,
+                "unit_price": 58000.0,
+                "discount_pct": 5
+            }, {
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 2,
+                "unit_price": 1200.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000031",
+        "order_ts": "2026-11-02T11:38:45Z",
+        "updated_at": "2026-11-02T11:38:45Z",
+        "status": "PLACED",
+        "channel": "STORE",
+        "payment_method": "NETBANKING",
+        "customer": {
+            "customer_id": "C009",
+            "name": "Arjun Menon",
+            "email": "arjun.menon@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S03",
+            "name": "DataPulse Indiranagar",
+            "city": "Bengaluru",
+            "region": "South",
+            "manager": "Farah Ali"
+        },
+        "items": [{
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 4,
+                "unit_price": 11500.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P005",
+                "name": "Backpack",
+                "category": "Accessories",
+                "list_price": 1800.0,
+                "quantity": 3,
+                "unit_price": 1800.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2625.0,
+                "quantity": 1,
+                "unit_price": 2625.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000032",
+        "order_ts": "2026-11-02T16:26:45Z",
+        "updated_at": "2026-11-02T16:26:45Z",
+        "status": "PLACED",
+        "channel": "STORE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C012",
+            "name": "Tara Bose",
+            "email": "tara.bose@example.com",
+            "city": "Mumbai",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S02",
+            "name": "DataPulse Saket",
+            "city": "Delhi",
+            "region": "North",
+            "manager": "Amit Verma"
+        },
+        "items": [{
+                "product_id": "P003",
+                "name": "Office Chair",
+                "category": "Furniture",
+                "list_price": 7200.0,
+                "quantity": 2,
+                "unit_price": 7200.0,
+                "discount_pct": 5
+            }, {
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 1,
+                "unit_price": 1200.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 2,
+                "unit_price": 58000.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000033",
+        "order_ts": "2026-11-02T21:14:45Z",
+        "updated_at": "2026-11-02T21:14:45Z",
+        "status": "PLACED",
+        "channel": "MOBILE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C012",
+            "name": "Tara Bose",
+            "email": "tara.bose@example.com",
+            "city": "Mumbai",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 3,
+                "unit_price": 450.0,
+                "discount_pct": 5
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000026",
+        "order_ts": "2026-11-01T11:38:45Z",
+        "updated_at": "2026-11-02T21:14:45Z",
+        "status": "PAID",
+        "channel": "STORE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C012",
+            "name": "Tara Bose",
+            "email": "tara.bose@example.com",
+            "city": "Mumbai",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 4,
+                "unit_price": 58000.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P003",
+                "name": "Office Chair",
+                "category": "Furniture",
+                "list_price": 7200.0,
+                "quantity": 1,
+                "unit_price": 7200.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2625.0,
+                "quantity": 4,
+                "unit_price": 2625.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000034",
+        "order_ts": "2026-11-03T02:02:45Z",
+        "updated_at": "2026-11-03T02:02:45Z",
+        "status": "PLACED",
+        "channel": "STORE",
+        "payment_method": "NETBANKING",
+        "customer": {
+            "customer_id": "C003",
+            "name": "Kabir Rao",
+            "email": "kabir.rao@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 2,
+                "unit_price": 1200.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000035",
+        "order_ts": "2026-11-03T06:50:45Z",
+        "updated_at": "2026-11-03T06:50:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "NETBANKING",
+        "customer": {
+            "customer_id": "",
+            "name": "Isha Patil",
+            "email": "isha.patil@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 1,
+                "unit_price": 450.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 2,
+                "unit_price": 1200.0,
+                "discount_pct": 5
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000036",
+        "order_ts": "2026-11-03T11:38:45Z",
+        "updated_at": "2026-11-03T11:38:45Z",
+        "status": "PLACED",
+        "channel": "STORE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C004",
+            "name": "Meera Iyer",
+            "email": "meera.iyer@example.com",
+            "city": "Mumbai",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S03",
+            "name": "DataPulse Indiranagar",
+            "city": "Bengaluru",
+            "region": "South",
+            "manager": "Farah Ali"
+        },
+        "items": [{
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 1,
+                "unit_price": 450.0,
+                "discount_pct": 5
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000029",
+        "order_ts": "2026-11-02T02:02:45Z",
+        "updated_at": "2026-11-03T11:38:45Z",
+        "status": "CANCELLED",
+        "channel": "ONLINE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C010",
+            "name": "Isha Patil",
+            "email": "isha.patil@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 4,
+                "unit_price": -1,
+                "discount_pct": 5
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000037",
+        "order_ts": "2026-11-03T16:26:45Z",
+        "updated_at": "2026-11-03T16:26:45Z",
+        "status": "PLACED",
+        "channel": "STORE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C008",
+            "name": "Anaya Gupta",
+            "email": "anaya.gupta@example.com",
+            "city": "Kolkata",
+            "region": "East",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S03",
+            "name": "DataPulse Indiranagar",
+            "city": "Bengaluru",
+            "region": "South",
+            "manager": "Farah Ali"
+        },
+        "items": [{
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 1,
+                "unit_price": 11500.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000038",
+        "order_ts": "2026-11-03T21:14:45Z",
+        "updated_at": "2026-11-03T21:14:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "NETBANKING",
+        "customer": {
+            "customer_id": "C003",
+            "name": "Kabir Rao",
+            "email": "kabir.rao@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2625.0,
+                "quantity": 3,
+                "unit_price": 2625.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000039",
+        "order_ts": "2026-11-04T02:02:45Z",
+        "updated_at": "2026-11-04T02:02:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C009",
+            "name": "Arjun Menon",
+            "email": "arjun.menon@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S02",
+            "name": "DataPulse Saket",
+            "city": "Delhi",
+            "region": "North",
+            "manager": "Amit Verma"
+        },
+        "items": [{
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 1,
+                "unit_price": 58000.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000040",
+        "order_ts": "2026-11-04T06:50:45Z",
+        "updated_at": "2026-11-04T06:50:45Z",
+        "status": "PLACED",
+        "channel": "STORE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C011",
+            "name": "Neel Kapoor",
+            "email": "neel.kapoor@example.com",
+            "city": "Kolkata",
+            "region": "East",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2625.0,
+                "quantity": 3,
+                "unit_price": 2625.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000041",
+        "order_ts": "2026-11-04T11:38:45Z",
+        "updated_at": "2026-11-04T11:38:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C001",
+            "name": "Aarav Shah",
+            "email": "aarav.shah@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S02",
+            "name": "DataPulse Saket",
+            "city": "Delhi",
+            "region": "North",
+            "manager": "Amit Verma"
+        },
+        "items": [{
+                "product_id": "P007",
+                "name": "Monitor",
+                "category": "Electronics",
+                "list_price": 13500.0,
+                "quantity": 1,
+                "unit_price": 13500.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P005",
+                "name": "Backpack",
+                "category": "Accessories",
+                "list_price": 1800.0,
+                "quantity": 2,
+                "unit_price": 1800.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 1,
+                "unit_price": 11500.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000042",
+        "order_ts": "2026-11-04T16:26:45Z",
+        "updated_at": "2026-11-04T16:26:45Z",
+        "status": "PLACED",
+        "channel": "MOBILE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C010",
+            "name": "Isha Patil",
+            "email": "isha.patil@example.com",
+            "city": "Pune",
+            "region": "West",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S03",
+            "name": "DataPulse Indiranagar",
+            "city": "Bengaluru",
+            "region": "South",
+            "manager": "Farah Ali"
+        },
+        "items": [{
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 2,
+                "unit_price": 450.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000043",
+        "order_ts": "2026-11-04T21:14:45Z",
+        "updated_at": "2026-11-04T21:14:45Z",
+        "status": "placed",
+        "channel": "STORE",
+        "payment_method": "NETBANKING",
+        "customer": {
+            "customer_id": "C009",
+            "name": "ARJUN MENON",
+            "email": "arjun.menon@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S02",
+            "name": "DataPulse Saket",
+            "city": "Delhi",
+            "region": "North",
+            "manager": "Amit Verma"
+        },
+        "items": [{
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 1,
+                "unit_price": 58000.0,
+                "discount_pct": 5
+            }, {
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 1,
+                "unit_price": 1200.0,
+                "discount_pct": 10
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000044",
+        "order_ts": "2026-11-05T02:02:45Z",
+        "updated_at": "2026-11-05T02:02:45Z",
+        "status": "???",
+        "channel": "STORE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C003",
+            "name": "Kabir Rao",
+            "email": "kabir.rao@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S02",
+            "name": "DataPulse Saket",
+            "city": "Delhi",
+            "region": "North",
+            "manager": "Amit Verma"
+        },
+        "items": [{
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 1,
+                "unit_price": 1200.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P003",
+                "name": "Office Chair",
+                "category": "Furniture",
+                "list_price": 7200.0,
+                "quantity": 1,
+                "unit_price": 7200.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 2,
+                "unit_price": 58000.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000022",
+        "order_ts": "2026-10-31T16:26:45Z",
+        "updated_at": "2026-11-05T02:02:45Z",
+        "status": "CANCELLED",
+        "channel": "ONLINE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C003",
+            "name": "Kabir Rao",
+            "email": "kabir.rao@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P005",
+                "name": "Backpack",
+                "category": "Accessories",
+                "list_price": 1800.0,
+                "quantity": 1,
+                "unit_price": 1800.0,
+                "discount_pct": 0
+            }, {
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 3,
+                "unit_price": 450.0,
+                "discount_pct": 10
+            }, {
+                "product_id": "P008",
+                "name": "Desk Lamp",
+                "category": "Furniture",
+                "list_price": 1200.0,
+                "quantity": 4,
+                "unit_price": 1200.0,
+                "discount_pct": 5
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000045",
+        "order_ts": "2026-11-05T06:50:45Z",
+        "updated_at": "2026-11-05T06:50:45Z",
+        "status": "PLACED",
+        "channel": "STORE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C006",
+            "name": "Sara Khan",
+            "email": "sara.khan@example.com",
+            "city": "Chennai",
+            "region": "South",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 3,
+                "unit_price": 11500.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000046",
+        "order_ts": "2026-11-05T11:38:45Z",
+        "updated_at": "2026-11-05T11:38:45Z",
+        "status": "PLACED",
+        "channel": "MOBILE",
+        "payment_method": "CASH",
+        "customer": {
+            "customer_id": "C007",
+            "name": "Vivaan Joshi",
+            "email": "vivaan.joshi@example.com",
+            "city": "Bengaluru",
+            "region": "South",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2625.0,
+                "quantity": 4,
+                "unit_price": 2625.0,
+                "discount_pct": 10
+            }, {
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 1,
+                "unit_price": 11500.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000047",
+        "order_ts": "2026-11-05T16:26:45Z",
+        "updated_at": "2026-11-05T16:26:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "CARD",
+        "customer": {
+            "customer_id": "C007",
+            "name": "Vivaan Joshi",
+            "email": "vivaan.joshi@example.com",
+            "city": "Bengaluru",
+            "region": "South",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P006",
+                "name": "Water Bottle",
+                "category": "Accessories",
+                "list_price": 450.0,
+                "quantity": 3,
+                "unit_price": 450.0,
+                "discount_pct": 5
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000048",
+        "order_ts": "2026-11-05T21:14:45Z",
+        "updated_at": "2026-11-05T21:14:45Z",
+        "status": "PLACED",
+        "channel": "ONLINE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C007",
+            "name": "Vivaan Joshi",
+            "email": "vivaan.joshi@example.com",
+            "city": "  Bengaluru  ",
+            "region": "South",
+            "loyalty_tier": "Silver"
+        },
+        "store": {
+            "store_id": "S04",
+            "name": "DataPulse Park Street",
+            "city": "Kolkata",
+            "region": "East",
+            "manager": "Sameer Kulkarni"
+        },
+        "items": [{
+                "product_id": "P004",
+                "name": "Desk",
+                "category": "Furniture",
+                "list_price": 11500.0,
+                "quantity": 1,
+                "unit_price": 11500.0,
+                "discount_pct": 0
+            }
+        ]
+    }, {
+        "order_id": "DP-DEV-000049",
+        "order_ts": "2026-11-06T02:02:45Z",
+        "updated_at": "2026-11-06T02:02:45Z",
+        "status": "PLACED",
+        "channel": "STORE",
+        "payment_method": "UPI",
+        "customer": {
+            "customer_id": "C011",
+            "name": "Neel Kapoor",
+            "email": "neel.kapoor@example.com",
+            "city": "Jaipur",
+            "region": "North",
+            "loyalty_tier": "Bronze"
+        },
+        "store": {
+            "store_id": "S01",
+            "name": "DataPulse Andheri",
+            "city": "Mumbai",
+            "region": "West",
+            "manager": "Priya Sen"
+        },
+        "items": [{
+                "product_id": "P001",
+                "name": "Laptop",
+                "category": "Electronics",
+                "list_price": 58000.0,
+                "quantity": 4,
+                "unit_price": 58000.0,
+                "discount_pct": 10
+            }, {
+                "product_id": "P005",
+                "name": "Backpack",
+                "category": "Accessories",
+                "list_price": 1800.0,
+                "quantity": 2,
+                "unit_price": 1800.0,
+                "discount_pct": 5
+            }, {
+                "product_id": "P002",
+                "name": "Headphones",
+                "category": "Electronics",
+                "list_price": 2625.0,
+                "quantity": 2,
+                "unit_price": 2625.0,
+                "discount_pct": 10
+            }
+        ]
+    }
+]

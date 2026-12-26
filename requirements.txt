@@ -1,0 +1,4 @@
+# Usage : Python packages for the data generator, the SCD2 test and the SQL renderer.
+azure-storage-blob
+duckdb>=1.4
+jinja2

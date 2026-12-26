@@ -1,0 +1,10 @@
+# Usage : Files that must never reach GitHub.
+.env
+*.p8
+.streamlit/secrets.toml
+data_generator/.state_*.json
+local_data/
+__pycache__/
+*.pyc
+.venv/
+*.zip

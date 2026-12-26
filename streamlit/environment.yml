@@ -1,0 +1,8 @@
+# Usage : Python packages that Streamlit in Snowflake installs for the dashboard.
+name: datapulse_dashboard
+channels:
+  - snowflake
+dependencies:
+  - streamlit
+  - pandas
+  - altair

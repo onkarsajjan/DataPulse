@@ -1,0 +1,53 @@
+# Usage : Tests every push to main, then deploys to DEV; start it by hand from the Actions tab to deploy PROD. Signs in without any password.
+name: Deploy DataPulse
+
+on:
+  push:
+    branches: [main]
+    paths: ["snowflake/**", "streamlit/**", "tests/**"]
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Target environment
+        type: choice
+        options: [DEV, PROD]
+        default: DEV
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "duckdb>=1.4" jinja2
+      - run: python tests/test_scd2.py
+      - run: python tools/render_sql.py --check
+
+  deploy:
+    # Usage : Skipped until you add the SNOWFLAKE_ACCOUNT repository variable (docs/SETUP_GUIDE.md, step 10).
+    needs: test
+    if: vars.SNOWFLAKE_ACCOUNT != ''
+    runs-on: ubuntu-latest
+    env:
+      SNOWFLAKE_ACCOUNT: ${{ vars.SNOWFLAKE_ACCOUNT }}
+      SNOWFLAKE_ROLE: DATAPULSE_ENGINEER
+      SNOWFLAKE_WAREHOUSE: DATAPULSE_PIPELINE_WH
+      TARGET: ${{ inputs.environment || 'DEV' }}
+      STORAGE_ACCOUNT: ${{ vars.STORAGE_ACCOUNT }}
+      ALERT_EMAIL: ${{ vars.ALERT_EMAIL }}
+    steps:
+      - uses: snowflakedb/snowflake-actions@v3
+        with:
+          use-oidc: true
+      - name: Fetch the latest commit into Snowflake
+        run: snow sql -x -q "ALTER GIT REPOSITORY datapulse_ops_db.git_sch.datapulse_repo FETCH"
+      - name: Deploy
+        run: >
+          snow sql -x -q "EXECUTE IMMEDIATE FROM @datapulse_ops_db.git_sch.datapulse_repo/branches/main/snowflake/deploy/deploy_all.sql
+          USING (env => '$TARGET', storage_account => '$STORAGE_ACCOUNT', alert_email => '$ALERT_EMAIL')"
